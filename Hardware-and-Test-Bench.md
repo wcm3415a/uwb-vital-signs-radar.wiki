@@ -23,4 +23,5 @@ A specific test bench incorporating a central barrier was designed and modeled u
 By eliminating both the direct line-of-sight leakage and peripheral room clutter, the custom test bench effectively isolated the target's echo, allowing for clear data acquisition.
 
 ---
+![Experimental Setup](images/image1.png)
 *(Note: Insert `Figure 1: Experimental setup of the UWB radar system` here by dragging and dropping your image into the GitHub editor)*
