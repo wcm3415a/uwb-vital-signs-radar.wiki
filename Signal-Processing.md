@@ -1,6 +1,6 @@
 # Signal Processing and VMD Algorithm 
 
-Extracting sub-millimeter physiological movements (respiration and heartbeat) from a raw Channel Impulse Response (CIR) requires a robust Digital Signal Processing (DSP) pipeline[cite: 4]. This page details the mathematical logic applied to the raw UWB data once it reaches the computer.
+Extracting sub-millimeter physiological movements (respiration and heartbeat) from a raw Channel Impulse Response (CIR) requires a robust Digital Signal Processing (DSP) pipeline. This page details the mathematical logic applied to the raw UWB data once it reaches the computer.
 
 ## 1. Why Phase over Amplitude?
 
