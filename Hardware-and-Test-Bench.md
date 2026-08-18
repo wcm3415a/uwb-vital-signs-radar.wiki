@@ -24,4 +24,4 @@ By eliminating both the direct line-of-sight leakage and peripheral room clutter
 
 ---
 ![Experimental Setup](images/image1.png)
-*(Note: Insert `Figure 1: Experimental setup of the UWB radar system` here by dragging and dropping your image into the GitHub editor)*
+`Figure 1: Experimental setup of the UWB radar system` 
